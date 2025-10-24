@@ -153,4 +153,4 @@ Then one row per sample with evaluated values.
 ---
 
 ## License
-MIT (add a `LICENSE` file if you haven’t yet).
+
